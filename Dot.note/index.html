@@ -1,0 +1,1338 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOT NOTE - Özel Tasarım Defterler</title>
+    <meta
+      name="description"
+      content="El yapımı, özel tasarım defterler. 50+ farklı tasarım, premium kalite, 24 saat teslimat."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="assets/images/logo.png" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+      <div class="loader-content">
+        <img
+          src="assets/images/logo.png"
+          alt="DOT NOTE Logo"
+          class="loader-logo"
+        />
+        <div class="loader-dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <div class="header-content">
+        <div class="logo" onclick="showHome()">
+          <img src="assets/images/logo.png" alt="DOT NOTE Logo" />
+          <span class="logo-text">DOT NOTE</span>
+        </div>
+        <nav id="mainNav">
+          <a href="#products">Ürünler</a>
+          <a href="pages/hakkimizda.html">Hakkımızda</a>
+          <a href="#contact">İletişim</a>
+        </nav>
+        <div class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Home Page -->
+    <div id="homePage">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content">
+          <h1>ÖZEL TASARIM<br />DEFTERLER</h1>
+          <p>
+            El yapımı, premium kalitede, size özel tasarlanmış defterler. Her
+            sayfa bir sanat eseri.
+          </p>
+          <a href="#products" class="cta-button">ÜRÜNLERİ KEŞFET</a>
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section class="stats">
+        <div class="stat-item">
+          <div class="stat-icon">✨</div>
+          <div class="stat-content">
+            <h3>100% EL YAPIMI</h3>
+            <p>Özenle Hazırlanır</p>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">📦</div>
+          <div class="stat-content">
+            <h3>HIZLI TESLİMAT</h3>
+            <p>2 Haftada Kapınızda</p>
+          </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">💎</div>
+          <div class="stat-content">
+            <h3>ÖZEL TASARIM</h3>
+            <p>Size Özel 10+ Seçenek</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories Selection Section -->
+      <section class="products-section main-section" id="products">
+        <h2 class="section-title">TASARIMLARIMIZ</h2>
+        <p class="section-intro-text">
+          Sevdiğin stili seç, örnekleri keşfet ve kendi defterini tasarla
+        </p>
+
+        <div class="category-cards-container">
+          <div
+            class="category-nav-card"
+            onclick="navigateToCategory('animation')"
+            data-category="animation"
+          >
+            <div class="category-card-icon">
+              <img src="assets/images/animation-card.png" alt="Animation" />
+            </div>
+            <h3>Animation Style</h3>
+            <p>Romantik anime ve sinematik tasarımlar</p>
+            <div class="category-card-arrow">→</div>
+          </div>
+
+          <div
+            class="category-nav-card"
+            onclick="navigateToCategory('ozeltasarim')"
+            data-category="ozeltasarim"
+          >
+            <div class="category-card-icon">
+              <img src="assets/images/ozeltasarim.jpg" alt="Özel Tasarım" />
+            </div>
+            <h3>Özel Tasarım</h3>
+            <p>Size özel, tamamen kişiselleştirilmiş defterler</p>
+            <div class="category-card-arrow">→</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How to Order Section -->
+      <section class="how-to-order">
+        <h2 class="section-title">NASIL SİPARİŞ VERİLİR?</h2>
+        <div class="steps-container">
+          <div class="step-item">
+            <div class="step-icon">1</div>
+            <h3>Tasarımını Seç & Siparişi Başlat</h3>
+            <p>
+              Web sitemizden beğendiğin defter tasarımını seç, “Sipariş Ver”
+              butonuna tıkla ve tercihlerini belirle.
+            </p>
+          </div>
+          <div class="step-arrow">→</div>
+          <div class="step-item">
+            <div class="step-icon">2</div>
+            <h3>Detayları WhatsApp’tan Paylaş</h3>
+            <p>
+              Siparişten sonra seni WhatsApp’a yönlendiriyoruz.<br />Kapak
+              fotoğraflarını ve istediğin detayları buradan bize gönderiyorsun.
+            </p>
+          </div>
+          <div class="step-arrow">→</div>
+          <div class="step-item">
+            <div class="step-icon">3</div>
+            <h3>Onayla & Teslim Al</h3>
+            <p>
+              Tasarladığımız kapağı sana WhatsApp’tan iletiyoruz.<br />Onay ve
+              <b>Havale / EFT</b> ödemesi sonrası defterini hazırlıyor, paketleyip kargoya veriyoruz
+              🚚
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact-section" id="contact">
+        <div class="contact-container">
+          <div class="contact-column">
+            <h4>SOSYAL MEDYA</h4>
+            <a href="https://www.instagram.com/dot.note2/" target="_blank"
+              >Instagram</a
+            >
+            <a href="https://www.tiktok.com/@dot.notetr?is_from_webapp=1&sender_device=pc" target="_blank">TikTok</a>
+            <a href="#" target="_blank">Pinterest</a>
+          </div>
+          <div class="contact-column">
+            <h4>İLETİŞİM</h4>
+            <a href="mailto:dot.note.2026@gmail.com">dot.note.2026@gmail.com</a>
+            <p>+90 535 928 74 88</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <p>&copy; 2026 DOT NOTE. Tüm hakları saklıdır.</p>
+      </footer>
+    </div>
+    <!-- End Home Page -->
+    <!-- Custom Designer Modal -->
+    <div id="designerModal" class="designer-modal">
+      <div class="modal-content">
+        <span class="close-modal" onclick="closeDesigner()">&times;</span>
+        <h2 class="modal-title">KENDİN TASARLA</h2>
+
+        <div class="designer-container-modal">
+          <!-- 1. Category Selector Phase -->
+          <div id="designCategorySelector" class="category-phase">
+            <h3>Hangi Stili Seçiyorsun?</h3>
+            <div class="category-selection-container">
+              <div
+                class="category-selection-card"
+                onclick="selectCategory('animation')"
+              >
+                <div class="cat-icon">�</div>
+                <h3>Animation Style</h3>
+                <p>Romantik anime ve sinematik tasarımlar</p>
+              </div>
+              <div
+                class="category-selection-card"
+                onclick="selectCategory('ozeltasarim')"
+              >
+                <div class="cat-icon">🎨</div>
+                <h3>Özel Tasarım</h3>
+                <p>Size özel, tamamen kişiselleştirilmiş defterler</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Tools Area (Hidden initially) -->
+          <div
+            id="designToolsWrapper"
+            class="designer-tools designer-tools-wrapper"
+          >
+            <div style="margin-bottom: 1rem">
+              <button
+                id="backToCategoryBtn"
+                onclick="resetCategorySelection()"
+                class="back-button-small"
+              >
+                ← Kategori Seçimine Dön
+              </button>
+            </div>
+
+            <h3>Dizayn Araçları</h3>
+
+            <div class="tool-group">
+              <label>Sayfa Düzeni</label>
+              <div class="selection-grid" id="layoutSelector">
+                <div class="selection-card active" data-value="Cizgili">
+                  Çizgili
+                </div>
+                <div class="selection-card" data-value="Noktali">Noktalı</div>
+                <div class="selection-card" data-value="Bos">Boş</div>
+              </div>
+            </div>
+
+            <div class="tool-group">
+              <label>Sayfa Sayısı</label>
+              <div class="selection-grid" id="pageCountSelector">
+                <div class="selection-card active" data-value="100 Sayfa">
+                  100 Sayfa
+                </div>
+              </div>
+            </div>
+
+            <div class="tool-group" id="styleSelectionGroup">
+              <label>Kapak Tasarım Stili</label>
+
+              <div class="style-category" id="romanticStyles">
+                <span class="category-label">🌹 ROMANTİK / ÇİFT</span>
+                <div class="style-grid">
+                  <div
+                    class="style-card active"
+                    data-value="Disney Pixar (Romantik)"
+                  >
+                    Disney Pixar
+                  </div>
+                  <div class="style-card" data-value="Anime (Makoto Shinkai)">
+                    Romantic Anime
+                  </div>
+                  <div class="style-card" data-value="Studio Ghibli">
+                    Studio Ghibli
+                  </div>
+                  <div class="style-card" data-value="Yarı-Gerçekçi">
+                    Semi-realistic
+                  </div>
+                </div>
+              </div>
+
+              <div class="style-category" id="friendsStyles">
+                <span class="category-label">👯‍♀️ ARKADAŞ / DOST</span>
+                <div class="style-grid">
+                  <div class="style-card" data-value="Best Friends Illustrated">
+                    Best Friends Illustrated
+                  </div>
+                  <div class="style-card" data-value="Sonsuz Dostluk">
+                    Friends Forever
+                  </div>
+                  <div class="style-card" data-value="Suluboya Anılar">
+                    Watercolor Memories
+                  </div>
+                  <div class="style-card" data-value="Eğlenceli Çizimler">
+                    Fun Doodles
+                  </div>
+                </div>
+              </div>
+
+              <div class="style-category" id="cinematicStyles">
+                <span class="category-label">🎬 SİNEMATİK & DRAMATİK</span>
+                <div class="style-grid">
+                  <div class="style-card" data-value="Arcane Stili">
+                    Arcane Style
+                  </div>
+                  <div class="style-card" data-value="DreamWorks">
+                    DreamWorks
+                  </div>
+                  <div class="style-card" data-value="Sinematik Konsept Sanatı">
+                    Painterly Art
+                  </div>
+                </div>
+              </div>
+
+              <div class="style-category" id="modernStyles">
+                <span class="category-label">✨ MODERN & ZARİF</span>
+                <div class="style-grid">
+                  <div class="style-card" data-value="Minimalist İllüstrasyon">
+                    Minimalist
+                  </div>
+                  <div class="style-card" data-value="Yüksek Kalite Editoryal">
+                    High-end Editorial
+                  </div>
+                  <div class="style-card" data-value="Sulu Boya">
+                    Soft Watercolor
+                  </div>
+                </div>
+              </div>
+
+              <div class="style-category" id="fantasyStyles">
+                <span class="category-label">🌌 FANTASTİK / MASALSI</span>
+                <div class="style-grid">
+                  <div class="style-card" data-value="Masalsı İllüstrasyon">
+                    Fairytale Illustration
+                  </div>
+                  <div class="style-card" data-value="Ethereal Fantasy">
+                    Ethereal Fantasy
+                  </div>
+                  <div class="style-card" data-value="Modern Hikaye Kitabı">
+                    Storybook Style
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tool-group">
+              <label>Kapak Rengi</label>
+              <div class="color-picker" id="colorPicker">
+                <div
+                  class="color-option active"
+                  style="background: #1a1a1a"
+                  data-color="#1a1a1a"
+                ></div>
+                <div
+                  class="color-option"
+                  style="background: #000000"
+                  data-color="#000000"
+                ></div>
+                <div
+                  class="color-option"
+                  style="background: #f4f1ea"
+                  data-color="#f4f1ea"
+                ></div>
+                <div
+                  class="color-option"
+                  style="background: #4a1010"
+                  data-color="#4a1010"
+                ></div>
+                <div
+                  class="color-option"
+                  style="background: #2d342d"
+                  data-color="#2d342d"
+                ></div>
+              </div>
+            </div>
+
+            <div class="tool-group">
+              <div class="form-row form-row-2">
+                <div>
+                  <label class="form-label">Kapak Başlığı</label>
+                  <input
+                    type="text"
+                    id="titleInput"
+                    placeholder="Örn: Our Story"
+                    class="text-input"
+                    oninput="updateTextFromInput()"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">İsimler</label>
+                  <input
+                    type="text"
+                    id="namesInput"
+                    placeholder="Örn: Ali & Ayşe"
+                    class="text-input"
+                    oninput="updateTextFromInput()"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Teslimat Bilgileri Section -->
+            <div class="tool-group address-section">
+              <label class="form-label primary">Teslimat Bilgileri</label>
+
+              <div style="margin-bottom: 1rem">
+                <label class="form-label">Adres Başlığı* (Ev, İş vb.)</label>
+                <input
+                  type="text"
+                  id="addrTitleInput"
+                  placeholder="Adres Başlığı"
+                  class="text-input"
+                />
+              </div>
+
+              <div class="form-row form-row-2">
+                <div>
+                  <label class="form-label">Ad</label>
+                  <input
+                    type="text"
+                    id="addrFirstNameInput"
+                    placeholder="Ad"
+                    class="text-input"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">Soyad</label>
+                  <input
+                    type="text"
+                    id="addrLastNameInput"
+                    placeholder="Soyad"
+                    class="text-input"
+                  />
+                </div>
+              </div>
+
+              <div style="margin-bottom: 1rem">
+                <label class="form-label">Telefon Numarası</label>
+                <input
+                  type="tel"
+                  id="addrPhoneInput"
+                  placeholder="05xx xxx xx xx"
+                  class="text-input"
+                  maxlength="11"
+                />
+              </div>
+
+              <div style="margin-bottom: 1rem">
+                <label class="form-label">Açık Adres (Detaylı)</label>
+                <textarea
+                  id="addrFullInput"
+                  placeholder="Mahalle, Cadde, Sokak, No..."
+                  class="text-input"
+                  style="height: 100px; resize: vertical"
+                ></textarea>
+                <p class="address-note">
+                  Kargonuzun size sorunsuz bir şekilde ulaşabilmesi için
+                  mahalle, cadde, sokak, bina gibi detay bilgileri eksiksiz
+                  girdiğinizden emin olun.
+                </p>
+              </div>
+
+              <div class="form-row form-row-3">
+                <div>
+                  <label class="form-label">İl</label>
+                  <input
+                    type="text"
+                    id="addrProvinceInput"
+                    placeholder="İl"
+                    class="text-input"
+                    list="provinceList"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">İlçe</label>
+                  <input
+                    type="text"
+                    id="addrDistrictInput"
+                    placeholder="İlçe"
+                    class="text-input"
+                    list="districtList"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">Mahalle</label>
+                  <input
+                    type="text"
+                    id="addrMahalleInput"
+                    placeholder="Mahalle"
+                    class="text-input"
+                    list="mahalleList"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row form-row-1">
+                <div>
+                  <label class="form-label">Sokak / Cadde</label>
+                  <input
+                    type="text"
+                    id="addrStreetInput"
+                    placeholder="Sokak / Cadde"
+                    class="text-input"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row form-row-3">
+                <div>
+                  <label class="form-label">Bina No</label>
+                  <input
+                    type="text"
+                    id="addrBinaNoInput"
+                    placeholder="Bina No"
+                    class="text-input"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">Daire No</label>
+                  <input
+                    type="text"
+                    id="addrDaireNoInput"
+                    placeholder="Daire"
+                    class="text-input"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">Posta Kodu (Opsiyonel)</label>
+                  <input
+                    type="text"
+                    id="addrZipInput"
+                    placeholder="Posta Kodu"
+                    class="text-input"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Summary Section -->
+            <div class="order-summary-box">
+              <div class="summary-title">Sipariş Özeti</div>
+              <div class="summary-row">
+                <span class="summary-label">Boyut:</span>
+                <span class="summary-value">A5 (Standard)</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Sayfa Düzeni:</span>
+                <span class="summary-value" id="summaryLayout">Çizgili</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Sayfa Sayısı:</span>
+                <span class="summary-value" id="summaryPages">100 Sayfa</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Tasarım Stili:</span>
+                <span class="summary-value" id="summaryStyle"
+                  >Disney Pixar (Romantik)</span
+                >
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Kapak Rengi:</span>
+                <span class="summary-value" id="summaryColor">Beyaz</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Kapak Başlığı:</span>
+                <span class="summary-value" id="summaryTitle">-</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">İsimler:</span>
+                <span class="summary-value" id="summaryNames">-</span>
+              </div>
+              <div class="summary-total-row">
+                <span class="summary-label-alt">📸 Kapak Fotoğrafı:</span>
+                <span class="summary-value-alt">WhatsApp'tan Gönderilecek</span>
+              </div>
+            </div>
+
+            <div class="payment-info-badge">💳 Ödeme: Havale / EFT</div>
+            <button class="order-button" onclick="finishDesign()">
+              TASARIMI TAMAMLA & WHATSAPP’TAN SİPARİŞ VER
+            </button>
+            <p class="designer-note">
+              * Siparişiniz WhatsApp üzerinden iletilecektir. Lütfen açılacak
+              ekranda kapakta olmasını istediğiniz fotoğrafı da bize göndermeyi
+              unutmayın!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Customization Modal (Outside homePage so it's always accessible) -->
+    <div id="customizationModal" class="designer-modal">
+      <div class="modal-content">
+        <span class="close-modal" onclick="closeCustomizationModal()"
+          >&times;</span
+        >
+        <h2 class="modal-title">DEFTER ÖZELLİKLERİNİ BELİRLE</h2>
+
+        <div class="designer-container-modal">
+          <div
+            class="customization-tools designer-tools-wrapper"
+            style="display: block"
+          >
+            <p class="section-intro-text">
+              Seçtiğiniz tasarım için defter özelliklerini belirleyin
+            </p>
+
+            <!-- Selected Design Display -->
+            <div
+              class="tool-group"
+              style="
+                background: var(--bg-secondary);
+                padding: 1.5rem;
+                border-radius: var(--radius-md);
+                margin-bottom: 2rem;
+              "
+            >
+              <label
+                style="
+                  font-size: 0.9rem;
+                  color: var(--text-secondary);
+                  margin-bottom: 0.5rem;
+                "
+                >Seçilen Tasarım</label
+              >
+              <div style="display: flex; align-items: center; gap: 1rem">
+                <div id="customSelectedDesignIcon" style="font-size: 3rem">
+                  🎨
+                </div>
+                <div>
+                  <h3
+                    id="customSelectedDesignName"
+                    style="margin: 0; font-size: 1.3rem"
+                  >
+                    Disney Pixar Style
+                  </h3>
+                  <p
+                    id="customSelectedDesignDesc"
+                    style="
+                      margin: 0;
+                      color: var(--text-secondary);
+                      font-size: 0.9rem;
+                    "
+                  >
+                    Film posteri tarzında romantik çiftler
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="tool-group">
+              <label>Sayfa Düzeni</label>
+              <div class="selection-grid" id="customLayoutSelector">
+                <div class="selection-card active" data-value="Cizgili">
+                  Çizgili
+                </div>
+                <div class="selection-card" data-value="Noktali">Noktalı</div>
+                <div class="selection-card" data-value="Bos">Boş</div>
+              </div>
+            </div>
+
+            <div class="tool-group">
+              <label>Sayfa Sayısı</label>
+              <div class="selection-grid" id="customPageCountSelector">
+                <div class="selection-card active" data-value="100 Sayfa">
+                  100 Sayfa
+                </div>
+              </div>
+            </div>
+
+            <div class="tool-group">
+              <div class="form-row form-row-2">
+                <div>
+                  <label class="form-label">Kapak Başlığı</label>
+                  <input
+                    type="text"
+                    id="customTitleInput"
+                    placeholder="Örn: Our Story"
+                    class="text-input"
+                    oninput="updateCustomizationSummary()"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">İsimler</label>
+                  <input
+                    type="text"
+                    id="customNamesInput"
+                    placeholder="Örn: Ali & Ayşe"
+                    class="text-input"
+                    oninput="updateCustomizationSummary()"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Teslimat Bilgileri Section -->
+            <div class="tool-group address-section">
+              <label class="form-label primary">Teslimat Bilgileri</label>
+
+              <div style="margin-bottom: 1rem">
+                <label class="form-label">Adres Başlığı* (Ev, İş vb.)</label>
+                <input
+                  type="text"
+                  id="customaddrTitleInput"
+                  placeholder="Adres Başlığı"
+                  class="text-input"
+                />
+              </div>
+
+              <div class="form-row form-row-2">
+                <div>
+                  <label class="form-label">Ad</label>
+                  <input
+                    type="text"
+                    id="customaddrFirstNameInput"
+                    placeholder="Ad"
+                    class="text-input"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">Soyad</label>
+                  <input
+                    type="text"
+                    id="customaddrLastNameInput"
+                    placeholder="Soyad"
+                    class="text-input"
+                  />
+                </div>
+              </div>
+
+              <div style="margin-bottom: 1rem">
+                <label class="form-label">Telefon Numarası</label>
+                <input
+                  type="tel"
+                  id="customaddrPhoneInput"
+                  placeholder="05xx xxx xx xx"
+                  class="text-input"
+                  maxlength="11"
+                />
+              </div>
+
+              <div style="margin-bottom: 1rem">
+                <label class="form-label">Açık Adres (Detaylı)</label>
+                <textarea
+                  id="customaddrFullInput"
+                  placeholder="Mahalle, Cadde, Sokak, No..."
+                  class="text-input"
+                  style="height: 100px; resize: vertical"
+                ></textarea>
+                <p class="address-note">
+                  Kargonuzun size sorunsuz bir şekilde ulaşabilmesi için
+                  mahalle, cadde, sokak, bina gibi detay bilgileri eksiksiz
+                  girdiğinizden emin olun.
+                </p>
+              </div>
+
+              <div class="form-row form-row-3">
+                <div>
+                  <label class="form-label">İl</label>
+                  <input
+                    type="text"
+                    id="customaddrProvinceInput"
+                    placeholder="İl"
+                    class="text-input"
+                    list="provinceList"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">İlçe</label>
+                  <input
+                    type="text"
+                    id="customaddrDistrictInput"
+                    placeholder="İlçe"
+                    class="text-input"
+                    list="districtList"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">Mahalle</label>
+                  <input
+                    type="text"
+                    id="customaddrMahalleInput"
+                    placeholder="Mahalle"
+                    class="text-input"
+                    list="mahalleList"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row form-row-1">
+                <div>
+                  <label class="form-label">Sokak / Cadde</label>
+                  <input
+                    type="text"
+                    id="customaddrStreetInput"
+                    placeholder="Sokak / Cadde"
+                    class="text-input"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row form-row-3">
+                <div>
+                  <label class="form-label">Bina No</label>
+                  <input
+                    type="text"
+                    id="customaddrBinaNoInput"
+                    placeholder="Bina No"
+                    class="text-input"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">Daire No</label>
+                  <input
+                    type="text"
+                    id="customaddrDaireNoInput"
+                    placeholder="Daire"
+                    class="text-input"
+                  />
+                </div>
+                <div>
+                  <label class="form-label">Posta Kodu (Opsiyonel)</label>
+                  <input
+                    type="text"
+                    id="customaddrZipInput"
+                    placeholder="Posta Kodu"
+                    class="text-input"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Summary Section -->
+            <div class="order-summary-box">
+              <div class="summary-title">Sipariş Özeti</div>
+              <div class="summary-row">
+                <span class="summary-label">Tasarım:</span>
+                <span class="summary-value" id="customSummaryDesign">-</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Boyut:</span>
+                <span class="summary-value">A5 (Standard)</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Sayfa Düzeni:</span>
+                <span class="summary-value" id="customSummaryLayout"
+                  >Çizgili</span
+                >
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Sayfa Sayısı:</span>
+                <span class="summary-value" id="customSummaryPages"
+                  >100 Sayfa</span
+                >
+              </div>
+
+              <div class="summary-row">
+                <span class="summary-label">Kapak Başlığı:</span>
+                <span class="summary-value" id="customSummaryTitle">-</span>
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">İsimler:</span>
+                <span class="summary-value" id="customSummaryNames">-</span>
+              </div>
+              <div class="summary-total-row">
+                <span class="summary-label-alt">📸 Kapak Fotoğrafı:</span>
+                <span class="summary-value-alt">WhatsApp'tan Gönderilecek</span>
+              </div>
+              <div
+                class="summary-row"
+                style="
+                  margin-top: 10px;
+                  border-top: 2px solid #e2e8f0;
+                  padding-top: 10px;
+                "
+              >
+                <span class="summary-label">Ürün Tutarı:</span>
+                <span class="summary-value" id="customSummaryProductPrice"
+                  >0 ₺</span
+                >
+              </div>
+              <div class="summary-row">
+                <span class="summary-label">Kargo Ücreti:</span>
+                <span class="summary-value">100 ₺</span>
+              </div>
+              <div class="summary-row total">
+                <span class="summary-label">TOPLAM:</span>
+                <span class="summary-value" id="customSummaryTotalPrice"
+                  >0 ₺</span
+                >
+              </div>
+            </div>
+
+            <button class="order-button" onclick="submitCustomOrder()">
+              TASARIMI TAMAMLA & WHATSAPP'TAN SİPARİŞ VER
+            </button>
+            <p class="designer-note">
+              * Siparişiniz WhatsApp üzerinden iletilecektir. Lütfen açılacak
+              ekranda kapakta olmasını istediğiniz fotoğrafı da bize göndermeyi
+              unutmayın!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Magazine Designer Modal -->
+    <div id="magazineDesignerModal" class="designer-modal">
+      <div class="modal-content">
+        <span class="close-modal" onclick="closeMagazineDesigner()"
+          >&times;</span
+        >
+        <h2
+          class="modal-title"
+          style="font-family: serif; letter-spacing: -1px"
+        >
+          DOT EDITORIAL DESIGNER
+        </h2>
+
+        <div
+          class="magazine-designer-container"
+          style="max-width: 800px; margin: 0 auto; padding: 1rem"
+        >
+          <!-- Progress Indicator -->
+          <div class="magazine-progress">
+            <div class="progress-info">
+              <span id="magCurrentPage">Sayfa 1 / 16</span>
+              <span id="magPageType">Kapak & Giriş</span>
+            </div>
+            <div class="progress-bar-container">
+              <div
+                id="magProgressBar"
+                class="progress-bar"
+                style="width: 6.25%"
+              ></div>
+            </div>
+          </div>
+
+          <!-- Page Content Area -->
+          <div id="magPageContent" class="mag-page-content">
+            <!-- Content will be injected by JavaScript -->
+          </div>
+
+          <!-- Navigation Buttons -->
+          <div
+            class="mag-nav-buttons"
+            style="
+              display: flex;
+              justify-content: space-between;
+              margin-top: 2rem;
+              gap: 1rem;
+            "
+          >
+            <button
+              id="magPrevBtn"
+              class="back-button-small"
+              onclick="magPrevPage()"
+              style="display: none"
+            >
+              ← Geri
+            </button>
+            <div style="flex-grow: 1"></div>
+            <button
+              id="magNextBtn"
+              class="order-button"
+              onclick="magNextPage()"
+              style="margin: 0"
+            >
+              Sonraki Sayfa →
+            </button>
+          </div>
+
+          <p
+            class="designer-note"
+            style="margin-top: 1.5rem; text-align: center"
+          >
+            * Her sayfa için fotoğraf ve mesajlarınızı ekleyin. Tamamladığınızda
+            WhatsApp üzerinden bize iletebilirsiniz.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Pages (Outside homePage so they can be shown when homePage is hidden) -->
+
+    <!-- Animation Style Category Page -->
+    <section class="category-page animation-page hidden" id="animation-page">
+      <div class="category-hero-image">
+        <img src="assets/images/animation-style.png" alt="Animation Style" />
+      </div>
+
+      <div class="category-page-header">
+        <h2>🎬 Animation Style</h2>
+        <p>
+          Kapağı biz tasarlıyoruz, defteri sen dolduruyorsun. Dot Note, hayal
+          gücünü animasyon ruhuyla birleştirir.
+        </p>
+      </div>
+
+      <div class="examples-grid">
+        <div class="example-card" onclick="showExampleDetail('animation-1')">
+          <div class="example-image">
+            <img
+              src="assets/images/cinematic-romance-1.png"
+              alt="Disney Pixar Style"
+            />
+          </div>
+          <div class="example-info">
+            <h4>Disney Pixar Style <span class="price-badge">500 ₺</span></h4>
+            <p>Film posteri tarzında romantik çiftler</p>
+          </div>
+        </div>
+
+        <div
+          class="example-card"
+          onclick="showExampleDetail('animation-2')"
+          style="cursor: pointer"
+        >
+          <div class="example-image">
+            <img
+              src="assets/images/anime-cinema-style.jpg"
+              alt="Anime Cinema Style"
+              style="width: 100%; height: 100%; object-fit: cover"
+            />
+          </div>
+          <div class="example-info">
+            <h4>Anime Cinema Style <span class="price-badge">500 ₺</span></h4>
+            <p>Sevimli anime tarzı karakterler</p>
+          </div>
+        </div>
+
+        <div
+          class="example-card"
+          onclick="showExampleDetail('animation-3')"
+          style="cursor: pointer"
+        >
+          <div class="example-image">
+            <img
+              src="assets/images/ghibli-style-1.jpg"
+              alt="Studio Ghibli Style"
+              style="width: 100%; height: 100%; object-fit: cover"
+            />
+          </div>
+          <div class="example-info">
+            <h4>
+              Studio Ghibli Çizim Stili <span class="price-badge">500 ₺</span>
+            </h4>
+            <p>Suluboya tarzı romantik sahneler</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Özel Tasarım Category Page -->
+    <section
+      class="category-page ozeltasarim-page hidden"
+      id="ozeltasarim-page"
+    >
+      <div class="category-page-header">
+        <span class="badge">Kişiye Özel</span>
+        <h2>🎨 Özel Tasarım Defter</h2>
+        <p>
+          En sevdiğiniz fotoğrafı yükleyin, başlığınızı yazın ve size özel premium defterinizi saniyeler içinde tasarlayın.
+        </p>
+      </div>
+
+      <div class="ozel-tasarim-designer">
+        <!-- Left Side: Upload & Controls -->
+        <div class="ozel-upload-section">
+          <div class="tool-group">
+            <label class="form-label"><span class="label-icon">📸</span> Kapak Fotoğrafı</label>
+            <div class="upload-area" id="ozelUploadArea" onclick="document.getElementById('ozelPhotoInput').click()">
+              <input type="file" id="ozelPhotoInput" accept="image/*" onchange="handleOzelPhotoUpload(event)" style="display: none;">
+              <div class="upload-placeholder" id="uploadPlaceholder">
+                <span class="upload-icon">✨</span>
+                <p>Bir fotoğraf seçin</p>
+                <span class="upload-hint">Veya buraya sürükleyin</span>
+              </div>
+              <img id="ozelUploadedImage" src="" alt="" style="display: none; max-width: 100%; max-height: 250px; border-radius: 12px; object-fit: contain;">
+            </div>
+          </div>
+          
+          <div class="ozel-title-input">
+            <label class="form-label"><span class="label-icon">✍️</span> Kapak Başlığı</label>
+            <input 
+              type="text" 
+              id="ozelTitleInput" 
+              placeholder="Örn: Serüvenimiz Başlıyor..." 
+              class="text-input"
+              oninput="updateOzelPreview()"
+              maxlength="30"
+            >
+          </div>
+
+          <div class="ozel-title-input">
+            <label class="form-label"><span class="label-icon">🎨</span> Başlık Yazı Rengi</label>
+            <div class="ozel-color-picker" id="ozelTitleColorPicker">
+              <div class="ozel-color-option" data-color="#000000" style="background: #000000;" onclick="selectOzelTitleColor(this)" title="Siyah"></div>
+              <div class="ozel-color-option" data-color="#001d3d" style="background: #001d3d;" onclick="selectOzelTitleColor(this)" title="Lacivert"></div>
+              <div class="ozel-color-option" data-color="#0b525b" style="background: #0b525b;" onclick="selectOzelTitleColor(this)" title="Koyu Yeşil"></div>
+              <div class="ozel-color-option" data-color="#38040e" style="background: #38040e;" onclick="selectOzelTitleColor(this)" title="Koyu Bordo"></div>
+              <div class="ozel-color-option" data-color="#432818" style="background: #432818;" onclick="selectOzelTitleColor(this)" title="Kahverengi"></div>
+              <div class="ozel-color-option active" data-color="#ffffff" style="background: #ffffff; border: 1px solid #ddd;" onclick="selectOzelTitleColor(this)" title="Beyaz"></div>
+            </div>
+          </div>
+
+          <div class="ozel-title-input">
+            <label class="form-label"><span class="label-icon">📕</span> Kapak Rengi</label>
+            <div class="ozel-color-picker" id="ozelColorPicker">
+              <div class="ozel-color-option active" data-color="#000000" style="background: #000000;" onclick="selectOzelColor(this)" title="Siyah"></div>
+              <div class="ozel-color-option" data-color="#001d3d" style="background: #001d3d;" onclick="selectOzelColor(this)" title="Lacivert"></div>
+              <div class="ozel-color-option" data-color="#0b525b" style="background: #0b525b;" onclick="selectOzelColor(this)" title="Koyu Yeşil"></div>
+              <div class="ozel-color-option" data-color="#38040e" style="background: #38040e;" onclick="selectOzelColor(this)" title="Koyu Bordo"></div>
+              <div class="ozel-color-option" data-color="#432818" style="background: #432818;" onclick="selectOzelColor(this)" title="Kahverengi"></div>
+              <div class="ozel-color-option" data-color="#ffffff" style="background: #ffffff; border: 1px solid #ddd;" onclick="selectOzelColor(this)" title="Beyaz"></div>
+            </div>
+          </div>
+
+          <div class="ozel-title-input">
+            <label class="form-label"><span class="label-icon">📖</span> Sayfa Düzeni</label>
+            <div class="selection-grid" id="ozelLayoutSelector" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem;">
+              <div class="selection-card active" data-value="Cizgili" onclick="selectOzelLayout(this)" style="padding: 0.8rem; text-align: center; border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer; font-size: 0.9rem;">Çizgili</div>
+              <div class="selection-card" data-value="Noktali" onclick="selectOzelLayout(this)" style="padding: 0.8rem; text-align: center; border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer; font-size: 0.9rem;">Noktalı</div>
+              <div class="selection-card" data-value="Bos" onclick="selectOzelLayout(this)" style="padding: 0.8rem; text-align: center; border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer; font-size: 0.9rem;">Boş</div>
+            </div>
+          </div>
+
+          <div class="ozel-title-input">
+            <label class="form-label">Sayfa Sayısı</label>
+            <div class="selection-grid" id="ozelPageCountSelector" style="display: grid; grid-template-columns: 1fr; gap: 0.5rem;">
+              <div class="selection-card active" data-value="100 Sayfa" style="padding: 0.8rem; text-align: center; border: 1px solid #000; border-radius: 8px; cursor: default; font-size: 0.9rem; background: #000; color: #fff;">100 Sayfa</div>
+            </div>
+          </div>
+
+          <div class="ozel-price-display">
+            <span class="price-label">Fiyat:</span>
+            <span class="price-value">500 ₺</span>
+          </div>
+
+          <!-- First Sipariş Ver Button (shows delivery form) -->
+          <button class="category-cta-button" id="ozelShowDeliveryBtn" onclick="showOzelDeliveryForm()" style="margin-top: 1rem;">
+            Sipariş Ver
+          </button>
+
+          <!-- Teslimat Bilgileri Section (Hidden Initially) -->
+          <div class="tool-group address-section" id="ozelDeliverySection" style="margin-top: 1.5rem; display: none;">
+            <label class="form-label primary" style="font-size: 1.1rem; margin-bottom: 1rem; display: block;">Teslimat Bilgileri</label>
+            
+            <div style="margin-bottom: 1rem;">
+              <label class="form-label">Adres Başlığı* (Ev, İş vb.)</label>
+              <input type="text" id="ozelAddrTitleInput" placeholder="Adres Başlığı" class="text-input">
+            </div>
+
+            <div class="form-row form-row-2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+              <div>
+                <label class="form-label">Ad</label>
+                <input type="text" id="ozelAddrFirstNameInput" placeholder="Ad" class="text-input">
+              </div>
+              <div>
+                <label class="form-label">Soyad</label>
+                <input type="text" id="ozelAddrLastNameInput" placeholder="Soyad" class="text-input">
+              </div>
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+              <label class="form-label">Telefon Numarası</label>
+              <input type="tel" id="ozelAddrPhoneInput" placeholder="05xx xxx xx xx" class="text-input" maxlength="11">
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+              <label class="form-label">Açık Adres (Detaylı)</label>
+              <textarea id="ozelAddrFullInput" placeholder="Mahalle, Cadde, Sokak, No..." class="text-input" style="height: 80px; resize: vertical;"></textarea>
+              <p class="address-note" style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.3rem;">Kargonuzun size sorunsuz bir şekilde ulaşabilmesi için mahalle, cadde, sokak, bina gibi detay bilgileri eksiksiz girdiğinizden emin olun.</p>
+            </div>
+
+            <div class="form-row form-row-3" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+              <div>
+                <label class="form-label">İl</label>
+                <input type="text" id="ozelAddrProvinceInput" placeholder="İl" class="text-input">
+              </div>
+              <div>
+                <label class="form-label">İlçe</label>
+                <input type="text" id="ozelAddrDistrictInput" placeholder="İlçe" class="text-input">
+              </div>
+              <div>
+                <label class="form-label">Mahalle</label>
+                <input type="text" id="ozelAddrMahalleInput" placeholder="Mahalle" class="text-input">
+              </div>
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+              <label class="form-label">Sokak / Cadde</label>
+              <input type="text" id="ozelAddrStreetInput" placeholder="Sokak / Cadde" class="text-input">
+            </div>
+
+            <div class="form-row form-row-3" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+              <div>
+                <label class="form-label">Bina No</label>
+                <input type="text" id="ozelAddrBinaNoInput" placeholder="Bina No" class="text-input">
+              </div>
+              <div>
+                <label class="form-label">Daire No</label>
+                <input type="text" id="ozelAddrDaireNoInput" placeholder="Daire" class="text-input">
+              </div>
+              <div>
+                <label class="form-label">Posta Kodu (Opsiyonel)</label>
+                <input type="text" id="ozelAddrZipInput" placeholder="Posta Kodu" class="text-input">
+              </div>
+            </div>
+
+            <!-- Final Order Button -->
+            <div class="payment-info-badge">💳 Ödeme: Havale / EFT</div>
+            <button class="category-cta-button" onclick="openOzelTasarimOrder()" style="margin-top: 1rem; width: 100%;">
+              Siparişi Tamamla
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Side: Notebook Preview -->
+        <div class="ozel-preview-section">
+          <h3 class="preview-title">Canlı Önizleme</h3>
+          <div class="notebook-preview" id="notebookPreview">
+            <div class="notebook-cover">
+              <div class="notebook-spine"></div>
+              <div class="notebook-front">
+                <div class="cover-image-container" id="coverImageContainer">
+                  <span class="placeholder-emoji">🎨</span>
+                </div>
+                <div class="cover-title" id="coverTitlePreview">Başlığınız</div>
+                <div class="cover-brand">DOT NOTE</div>
+              </div>
+            </div>
+          </div>
+          <p class="preview-hint">* Gerçek ürün görünümü tasarım sürecinde farklılık gösterebilir.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Detail Page -->
+    <div id="detailPage" class="product-detail">
+      <div class="detail-header"></div>
+      <div class="detail-content">
+        <div class="detail-images">
+          <div class="main-image" id="mainImage">📕</div>
+          <div class="thumbnail-grid" id="thumbnailGrid">
+            <!-- Thumbnails will be injected by JS -->
+          </div>
+        </div>
+        <div class="detail-info">
+          <h1 id="detailTitle"></h1>
+          <div class="detail-price" id="detailPrice"></div>
+
+          <div class="specs">
+            <h3>Ürün Özellikleri</h3>
+            <div class="spec-item">
+              <span class="spec-label">Sayfa Sayısı:</span>
+              <span>100 Sayfa</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Kağıt Türü:</span>
+              <span>Premium 120gsm</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Boyut:</span>
+              <span>A5 (14.8 x 21 cm)</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Cilt Türü:</span>
+              <span>Sert Kapak</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Kişiselleştirme:</span>
+              <span>Mevcut</span>
+            </div>
+          </div>
+
+          <div class="features">
+            <h3>Özellikler</h3>
+            <ul>
+              <li>El yapımı özel tasarım kapak</li>
+              <li>Çevre dostu, geri dönüştürülebilir kağıt</li>
+              <li>Noktalı ve çizgili sayfa seçenekleri</li>
+              <li>Elastik kapama bandı</li>
+              <li>İç cep bölümü</li>
+              <li>Şerit yer imi</li>
+              <li>İsim ve mesaj kişiselleştirme imkanı</li>
+              <li>Özel hediye kutusu ile gönderim</li>
+            </ul>
+          </div>
+
+          <div class="form-row form-row-1" style="flex-direction: column; align-items: center; gap: 0.8rem;">
+            <div class="payment-info-badge">💳 Ödeme: Havale / EFT</div>
+            <button class="order-button" id="orderButton">SİPARİŞ VER</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- WhatsApp Button -->
+    <a
+      href="https://wa.me/905359287488"
+      target="_blank"
+      class="whatsapp-button"
+      title="WhatsApp ile iletişime geç"
+    >
+      💬
+    </a>
+
+    <!-- Cropping Modal -->
+    <div id="cropperModal" class="designer-modal" style="display: none; z-index: 2000;">
+      <div class="modal-content" style="max-width: 600px;">
+        <span class="close-modal" onclick="closeCropperModal()">&times;</span>
+        <h2 class="modal-title">FOTOĞRAFI KIRP</h2>
+        <div style="margin-bottom: 1.5rem; overflow: hidden; border-radius: 12px; background: #f0f0f0; max-height: 400px;">
+          <img id="cropperImage" src="" alt="To crop" style="max-width: 100%;">
+        </div>
+        <div class="cropper-controls" style="display: flex; gap: 1rem; justify-content: center; margin-bottom: 1.5rem;">
+          <button class="back-button-small" onclick="cropper.rotate(-90)" title="Sola Döndür">↺</button>
+          <button class="back-button-small" onclick="cropper.rotate(90)" title="Sağa Döndür">↻</button>
+          <button class="back-button-small" onclick="cropper.zoom(0.1)" title="Yakınlaştır">+</button>
+          <button class="back-button-small" onclick="cropper.zoom(-0.1)" title="Uzaklaştır">-</button>
+        </div>
+        <button class="order-button" onclick="finishCropping()">TAMAMLA VE ÖNİZLE</button>
+      </div>
+    </div>
+
+    <script src="assets/js/script.js" defer></script>
+    <!-- Version: 1.0.1 - Redeploy Trigger -->
+
+    <!-- Address Datalists -->
+    <datalist id="provinceList"></datalist>
+    <datalist id="districtList"></datalist>
+    <datalist id="mahalleList"></datalist>
+  </body>
+</html>
